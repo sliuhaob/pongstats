@@ -1,6 +1,6 @@
 # PongStats 乒乓球赛事库
 
-[国际赛事](https://sliuhaob.github.io/pongstats/) · [国内赛事](https://sliuhaob.github.io/pongstats/?scope=cn) · [数据来源与统计口径](https://sliuhaob.github.io/pongstats/#/about)
+[国际赛事](https://pingpong.roxy-design.com/) · [国内赛事](https://pingpong.roxy-design.com/?scope=cn) · [数据来源与统计口径](https://pingpong.roxy-design.com/#/about)
 
 查询 2000 年以来收录的国际和中国国内乒乓球赛事，按时间、项目、轮次筛选球员战绩和交手记录。点击比赛查看来源，点击冠军或亚军数字查看决赛。
 
